@@ -30,3 +30,8 @@ Postavljene su teksture. Takodje, nakon svakog prolaska kroz ceo nivo prepreke m
 ![](https://raw.githubusercontent.com/MATF-RG19/RG158-my-cube-runner/master/Izgled%20projekta/5._izvestaj_2.png)
 ![](https://raw.githubusercontent.com/MATF-RG19/RG158-my-cube-runner/master/Izgled%20projekta/5._izvestaj_3.png)
 
+
+##  **5. Nedelja**
+
+Odradjene primedbe iz issues strane. Prvenstveno dodata necessary stavka odnosno napisani su izvestaji. Odradjena animacija kretanja svemirskog broda. Main podeljen na vise delova napravljena biblioteka drawing.h .
+
